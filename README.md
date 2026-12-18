@@ -8,7 +8,7 @@
 
 **Live App**: https://protocolbuddy.online/
 
-A Next.js web application that provides extensive library of evidence-based health protocols with precision dosage calculators. The app features weight-based dosing, liquid concentration converters, an AI Q&A assistant, and a paywall system with Stripe integration.
+A Next.js web application with health protocols for supplements, diets and exercise, based on published research, with dosage calculators and session timers. It includes an AI Q&A assistant and a paywall system with Stripe integration.
 
 ## Features
 
@@ -19,6 +19,8 @@ A Next.js web application that provides extensive library of evidence-based heal
   - Liquid dose converter (mg/ml calculations)
   - Powder solution calculator (dissolving powders in liquid)
   - Static dosing options
+- **Session Timers**: Guided timers for protocols you do rather than take (breathing, meditation, walking, interval training and more), with weekly progress
+- **Supplement Tools**: Cost comparison and capsule supply planner, plus a Key Facts summary on every protocol
 - **AskBuddy**: AI Q&A widget that answers health questions and links to relevant protocols
 - **Guides**: Long-form guides covering dosage calculation, safety/research, and protocol explainers
 - **Protocol Search**: Whole-word keyword search across protocol names, descriptions, instructions, and cautions
