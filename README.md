@@ -13,7 +13,7 @@ A Next.js web application with health protocols for supplements, diets and exerc
 ## Features
 
 - **Protocol System**: Extensive library of evidence-based health protocols covering vitamins, minerals, antiparasitics, metabolic support, detoxification, and more
-- **Protocol Stacks**: Curated multi-protocol combinations (e.g. Sleep, Longevity, Cognitive) that pair complementary protocols toward a shared goal
+- **Protocol Stacks**: Curated multi-protocol combinations (e.g. Better Sleep, Longevity, Focus and Memory) that pair complementary protocols toward a shared goal
 - **Dosage Calculators**:
   - Weight-based calculations (kg/lb)
   - Liquid dose converter (mg/ml calculations)
@@ -23,8 +23,8 @@ A Next.js web application with health protocols for supplements, diets and exerc
 - **Supplement Tools**: Cost comparison and capsule supply planner, plus a Key Facts summary on every protocol
 - **AskBuddy**: AI Q&A widget that answers health questions and links to relevant protocols
 - **Guides**: Long-form guides covering dosage calculation, safety/research, and protocol explainers
-- **Protocol Search**: Whole-word keyword search across protocol names, descriptions, instructions, and cautions
-- **Calendar Integration**: Set reminders and add protocols to your calendar
+- **Protocol Search**: Keyword search across protocol names, keywords, descriptions, instructions, and cautions
+- **Calendar Integration**: Add protocols to Google Calendar
 - **Print to PDF**: Export protocols and dosage information as PDF documents
 - **Saved Protocols**: Bookmark and manage your favorite protocols
 - **Payment Integration**: Metered paywall (a few free views, then monthly, annual or lifetime access) with Stripe checkout and a self-serve billing portal
@@ -57,7 +57,7 @@ A Next.js web application with health protocols for supplements, diets and exerc
 
 - **Protocol Definition**: Each protocol is a TypeScript object with standardized schema
 - **Protocol Interface**: Dosage calculations, categories, and safety information
-- **Categories**: Vitamins, minerals, antiparasitics, metabolic support, detoxification, circulation, cognitive, immune support, pain relief, respiratory, antibacterial, antiviral, anti-inflammatory
+- **Categories**: 15 categories: Anti-Inflammatory, Antibacterial, Antiparasitic, Antiviral, Circulation, Cognitive, Detoxification, Gut Health, Hormonal, Immune Support, Metabolic, Mineral, Pain Relief, Respiratory, Vitamin
 
 ### Dosage Calculators
 
@@ -70,14 +70,13 @@ A Next.js web application with health protocols for supplements, diets and exerc
 
 ### Protocol Stacks
 
-- **Curated Combinations**: Multi-protocol stacks (Sleep, Longevity, Cognitive, and more) pairing protocols that work synergistically toward a shared goal
-- **Rationale**: Each stack explains the mechanism behind why its component protocols are combined
+- **Curated Combinations**: Multi-protocol stacks (Better Sleep, Longevity, Focus and Memory, and more) pairing complementary protocols toward one goal, checked against each other for known conflicts
 
 ### AskBuddy (AI Q&A)
 
 - **AI-Powered Answers**: Answers health questions and links to relevant protocols
 - **Relevance Guardrails**: Constrained to known protocols to prevent hallucinated recommendations
-- **Safety Replies**: Overdose and fatal-dose questions get a fixed redirect to a healthcare professional, never AI advice
+- **Safety Replies**: Overdose questions get a fixed redirect to a healthcare professional; self-harm questions get a crisis message, never AI advice
 - **Cost Limits**: Per-IP request caps and a free-question allowance
 
 ### Guides
@@ -87,7 +86,7 @@ A Next.js web application with health protocols for supplements, diets and exerc
 
 ### Protocol Search
 
-- **Whole-word Matching**: Search across protocol names, keywords, descriptions, instructions, and cautions without false-positive substring matches
+- **Keyword Matching**: Search across protocol names, keywords, descriptions, instructions, and cautions (short terms match the start of a word)
 
 ### Payment & Access Control
 
